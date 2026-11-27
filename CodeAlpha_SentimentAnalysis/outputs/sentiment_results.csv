@@ -1,0 +1,21 @@
+text,compound,sentiment,emotions
+"Absolutely love this phone, the battery lasts two days and the camera is amazing!",0.862,Positive,['Joy']
+Terrible quality. It stopped working after one week and support never replied.,-0.3182,Negative,"['Anger', 'Trust']"
+"It is okay, does the job but nothing special.",-0.3479,Negative,['None']
+Fast delivery and great packaging. Very happy with my purchase.,0.8439,Positive,['Joy']
+"Worst purchase ever, I want my money back. Very disappointed.",-0.8016,Negative,"['Anger', 'Sadness']"
+The sound is decent for the price. Average product.,0.0,Neutral,['None']
+"Excellent value, the screen is gorgeous and the build feels premium.",0.8779,Positive,"['Joy', 'Trust']"
+Screen cracked in a week. Poor build and I am angry about the waste of money.,-0.8481,Negative,"['Anger', 'Sadness']"
+"Not bad, but the charger heats up a lot. I am a bit worried.",-0.2204,Negative,['Fear']
+"Fantastic customer service, they fixed my issue in minutes. Thank you!",0.75,Positive,['Joy']
+The product arrived late and the box was damaged. Frustrating experience.,-0.7003,Negative,['Anger']
+Works as described. No complaints.,-0.5994,Negative,['Trust']
+"I am so excited to use it every day, best gift I got for myself!",0.8775,Positive,['Joy']
+Software keeps crashing and hanging. Awful and annoying.,-0.6908,Negative,['Anger']
+"Good laptop for students, smooth performance and light weight.",0.4404,Positive,['None']
+"Disgusting smell from the plastic, I fear it is not safe.",-0.8404,Negative,"['Anger', 'Fear']"
+Packaging was fine. Product is what it says.,0.2023,Positive,['None']
+"Super impressed, would definitely recommend to my friends and family.",0.936,Positive,"['Joy', 'Trust']"
+Overpriced for what it offers. Sad that I trusted the reviews.,0.0,Neutral,"['Sadness', 'Trust']"
+"Battery is average, camera is great, price is fair.",0.7506,Positive,['Joy']
